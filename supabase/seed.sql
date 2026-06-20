@@ -1,0 +1,52 @@
+insert into camps (
+  title,
+  slug,
+  city,
+  direction,
+  short_description,
+  full_description,
+  price,
+  age_from,
+  age_to,
+  dates,
+  address,
+  image_url,
+  gallery,
+  payment_url,
+  is_active
+) values
+(
+  'Football Pro Camp',
+  'football-pro-camp',
+  'Москва',
+  'football',
+  'Футбольный лагерь для детей 8–14 лет с тренировками, турнирами и восстановлением.',
+  'Football Pro Camp подходит детям, которые хотят улучшить технику, скорость принятия решений и командное взаимодействие.',
+  59000,
+  8,
+  14,
+  '1–14 июля 2026',
+  'Москва, спортивная база Северная Арена',
+  '/images/camp-football.svg',
+  array['/images/camp-football.svg'],
+  null,
+  true
+),
+(
+  'Ice Hockey Skills',
+  'ice-hockey-skills',
+  'Санкт-Петербург',
+  'hockey',
+  'Хоккейная смена с ледовыми тренировками, техникой катания и бросковой подготовкой.',
+  'Программа включает лед, зал, теорию, бросковую зону и восстановление.',
+  72000,
+  9,
+  16,
+  '5–18 июля 2026',
+  'Санкт-Петербург, Ледовый центр Невский',
+  '/images/camp-hockey.svg',
+  array['/images/camp-hockey.svg'],
+  null,
+  true
+)
+on conflict (slug) do nothing;
