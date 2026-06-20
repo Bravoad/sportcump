@@ -2,6 +2,7 @@
   "name": "sport-camps-aggregator",
   "version": "1.0.0",
   "private": true,
+  "license": "MIT",
   "type": "module",
   "scripts": {
     "dev": "next dev",
